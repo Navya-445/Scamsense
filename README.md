@@ -38,20 +38,14 @@ ScamSense is an AI-powered scam detection application that analyzes SMS messages
 This project uses two public datasets for training the Machine Learning models (not included in this repository).
 
 1. **SMS Spam Collection Dataset**
-   - **Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/228/sms+spam+collection)
+   - **Source:** [UCI Machine Learning Repository]
    - **Creators:** Tiago A. Almeida & José María Gómez Hidalgo
    - **DOI:** [10.24432/C5CC84](https://doi.org/10.24432/C5CC84)
    - **License:** CC BY 4.0
 
 2. **SpamAssassin Public Corpus**
-   - **Source:** [Apache SpamAssassin Public Corpus](https://spamassassin.apache.org/old/publiccorpus/)
+   - **Source:** [Apache SpamAssassin Public Corpus]
    - **Maintainer:** Apache SpamAssassin Project
-
-## 🔐 Environment Configuration
-
-Configure the required environment variables in local `.env` files, including your Gemini API key.
-
-**Note:** Trained ML model files (`.pkl`) and datasets are excluded from this repository and remain local.
 
 ## 👩‍💻 Author
 
